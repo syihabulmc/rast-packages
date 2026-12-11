@@ -4776,11 +4776,11 @@
                 "source": "https://github.com/Enricko/RAST/tree/v0.12.1",
                 "verification": "Rebuilt by the mirror owner from Enricko/rast-packages apps/code-editor against RAST frontend v0.12.1 (commit 2f8c507d): npm ci, scripts/build-ui.sh passed tsc --noEmit and 5/5 ui-tests, then esbuild. Not built by RAST CI; no attestation."
               },
-              "sha256": "191c6dfcd85bedf6821baae6acd81a27596817f5abe4e720ead52914679fa242",
-              "size": 435887,
+              "sha256": "a79918acd59e67713cc53efa4e7f9a781b1f26f012c2da20fff1c410775cf21a",
+              "size": 435793,
               "stripComponents": 0,
               "target": "linux-x86_64",
-              "url": "https://github.com/syihabulmc/rast-packages/releases/download/code-editor-v1.0.1/code-editor-1.0.1-linux-x86_64.tar.gz"
+              "url": "https://github.com/syihabulmc/rast-packages/releases/download/code-editor-v1.0.1-rev2/code-editor-1.0.1-linux-x86_64.tar.gz"
             }
           ],
           "channel": "stable",
@@ -4796,14 +4796,14 @@
           "license": "AGPL-3.0-only",
           "minRastVersion": "0.12.0",
           "name": "Code Editor",
-          "notes": "Mirror build for the syihabulmc signed catalog (sequence 134): source apps/code-editor from Enricko/rast-packages, built against RAST frontend v0.12.1 (commit 2f8c507d). Type-checked, 5/5 tests, bundled with RAST's build-app.mjs on the mirror owner's server. The catalog publisher id stays \"rast\" because RAST requires it and refuses a manifest whose publisher differs.",
+          "notes": "Mirror build for the syihabulmc signed catalog (sequence 134): source apps/code-editor from Enricko/rast-packages, built against RAST frontend v0.12.1 (commit 2f8c507d). Type-checked, 5/5 tests, bundled with RAST's build-app.mjs on the mirror owner's server. The catalog publisher id stays \"rast\" because RAST requires it and refuses a manifest whose publisher differs. [rev2: archive repacked so ui/ sits at the package root; stripComponents is 0, so the previous wrapper directory made 'ui/app.js' unreachable]",
           "publisher": {
             "id": "rast",
             "name": "RAST",
             "url": "https://github.com/Enricko/rast-packages"
           },
           "releaseDate": "2026-12-11",
-          "revision": 1,
+          "revision": 2,
           "schemaVersion": 1,
           "type": "app",
           "version": "1.0.1"
@@ -5010,5 +5010,5 @@
   },
   "repository": "https://github.com/Enricko/rast-packages",
   "schemaVersion": 1,
-  "sequence": 134
+  "sequence": 135
 }
