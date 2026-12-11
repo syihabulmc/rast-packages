@@ -1,8 +1,0 @@
-work/
-dist/
-results/
-artifacts/
-__pycache__/
-*.pem
-!keys/*.pub.pem
-!apps/craft-web/*.pub.pem
